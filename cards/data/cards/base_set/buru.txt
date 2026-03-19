@@ -1,0 +1,9 @@
+type:summon
+name:Buru
+img: 
+cost:5
+energy_type:NEUTRAL
+power:3
+health:10
+spd:-2
+charge:1

@@ -1,0 +1,9 @@
+type:summon
+name:Shadow Clone
+img: 
+cost:2
+energy_type:NEUTRAL
+power:X
+health:1
+spd:0
+effect:trigger;SETUP,condition;null,action;type swap|target self.energy|amount multi

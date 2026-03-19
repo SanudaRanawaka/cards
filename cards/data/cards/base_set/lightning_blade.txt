@@ -1,0 +1,9 @@
+type:attack
+name:Lightning Blade
+img: 
+cost:3
+power:5
+spd:0
+badges:BULL,CHAIN
+effect:trigger;SUCCESS,condition;null,action;type modify|target self.power|amount +1|duration inf
+effect:trigger;FAIL,condition;null,action;type buff|target self.def|amount 0.5|duration 1.action

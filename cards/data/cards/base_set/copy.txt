@@ -1,0 +1,7 @@
+type:attack,defense
+name:Copy
+img: 
+cost:?
+energy_type:?
+power:?
+spd:?

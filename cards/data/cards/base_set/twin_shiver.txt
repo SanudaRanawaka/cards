@@ -1,0 +1,8 @@
+type:attack
+name:Twin Shiver
+img: 
+cost:4
+energy_type:Lightning
+power:8
+spd:-2
+badges:STUN

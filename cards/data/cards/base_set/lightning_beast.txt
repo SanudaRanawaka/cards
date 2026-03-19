@@ -1,0 +1,8 @@
+type:summon,attack,defense
+name:Lightning Beast
+img: 
+cost:4
+energy_type:LIGHTNING
+power:+5
+health:1
+spd:-2

@@ -1,0 +1,17 @@
+base_set:kakashi:1
+base_set:read:3
+base_set:shadow_clone:3
+base_set:bisuke:2
+base_set:buru:2
+base_set:copy:3
+base_set:fire_ball:3
+base_set:lightning_beast:2
+base_set:lightning_clone:2
+base_set:lightning_blade:3
+base_set:mud_wall:3
+base_set:pakkun:3
+base_set:reflect:2
+base_set:shiba:1
+base_set:tracking_fang:1
+base_set:twin_shiver:2
+base_set:water_dragon:2

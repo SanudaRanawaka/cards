@@ -1,0 +1,7 @@
+type:attack,defense
+name:Water Dragon
+img: 
+cost:X
+energy_type:WATER
+power:2X
+spd:-1

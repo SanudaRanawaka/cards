@@ -1,0 +1,10 @@
+type:character
+name:Kakashi
+img: 
+energy:2
+energy_type:OMNI
+power:+1
+health:30
+spd:2
+effect:trigger;SETUP,condition;null,action;type swap|target self.energy|amount multi
+effect:trigger;TAKE_DMG,condition;self.hp.lt5,action;type modify|target self.card.lightning_blade|mods nrg_0/pwr_+2

@@ -1,0 +1,7 @@
+type:defense
+name:Reflect
+img: 
+cost:?
+energy_type:?
+power:?
+spd:?

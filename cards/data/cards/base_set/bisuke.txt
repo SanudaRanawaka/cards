@@ -1,0 +1,10 @@
+type:summon
+name:Bisuke
+img: 
+cost:3
+energy_type:NEUTRAL
+power:1
+health:6
+spd:0
+charge:1
+effect:trigger;SETUP,condition;null,action;type swap|target self.energy|amount multi

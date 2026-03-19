@@ -1,0 +1,8 @@
+type:attack
+name:Tracking Fang
+img: 
+cost:0
+energy_type:NEUTRAL
+power:X
+spd:-2
+badges:STUN

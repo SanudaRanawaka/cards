@@ -1,0 +1,8 @@
+type:attack,defense
+name:Fire Ball
+img: 
+cost:2
+energy_type:FIRE
+power:3
+spd:-1
+badges:BLIND

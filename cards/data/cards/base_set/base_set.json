@@ -1,0 +1,53 @@
+{
+	"kakashi":{	"name": "Kakashi",
+					"img":"",
+	  				"type":"character",
+	  				"nrg": 2,
+	  				"power": "+1",
+	  				"health": 30,
+	  				"spd":2,
+	  				"effects": [{"trigger": "SETUP",
+								 "condition":null,
+							     "action": {"type": "swap",
+							     			"target": "self:energy",
+							     			"amount": "multi"}
+											},
+						  		{"trigger": "TAKE_DMG",
+								 "condition":"self:hp:lt5",
+  							     "action": {"type": "modify",
+  							     			"target": "self:card:lightning_blade",
+  							     			"mods": ["nrg:0","pwr:+2"]}
+											}]
+				},
+	"read":{		"name": "Read",
+					"img":"",
+	  				"type":"attack",
+					"power":null,
+	  				"cost": 0,
+	  				"spd":0,
+					"badges":["IDLE"],
+	  				"effects": [{"trigger": "SUCCESS",
+							     "action": {"type": "modify",
+							     			"target": "self:power",
+							     			"amount": "+1"},
+											"duration":"inf"
+											},
+								{"trigger": "FAIL",
+							     "action": {"type": "buff",
+							     			"target": "self:def",
+							     			"amount": "0.5"},
+											"duration":"1:action"
+											}]
+				},
+	"shadow_clone":{"name": "Shadow Clone",
+					"img":"",
+	  				"type":"summon",
+					"power":"X",
+	  				"cost": 2,
+	  				"spd":0,
+					"hp":1,
+					"badges":[],
+	  				"effects": []
+				},
+  
+}

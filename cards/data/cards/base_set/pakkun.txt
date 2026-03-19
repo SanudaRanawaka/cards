@@ -1,0 +1,10 @@
+type:summon
+name:Pakkun
+img: 
+cost:2
+energy_type:NEUTRAL
+power:1
+health:5
+spd:0
+charge:1
+effect:trigger;SETUP,condition;null,action;type swap|target self.energy|amount multi

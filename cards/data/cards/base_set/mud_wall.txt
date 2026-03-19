@@ -1,0 +1,8 @@
+type:defense
+name:Mud Wall
+img: 
+cost:2
+energy_type:EARTH
+power:8
+spd:-1
+badges:BLIND

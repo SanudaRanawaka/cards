@@ -1,0 +1,10 @@
+type:summon
+name:Shiba
+img: 
+cost:4
+energy_type:NEUTRAL
+power:2
+health:7
+spd:-1
+charge:1
+effect:trigger;SETUP,condition;null,action;type swap|target self.energy|amount multi
